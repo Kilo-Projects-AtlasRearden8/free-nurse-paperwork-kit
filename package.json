@@ -1,0 +1,17 @@
+{
+  "name": "free-nurse-paperwork-kit",
+  "version": "1.0.0",
+  "description": "Free fillable paperwork kit for nurses: shift notes, CE log, license renewal checklist, preceptor sign-off sheet. Education/organization only, not medical advice. Credit: Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dylanasdale/free-nurse-paperwork-kit"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module"
+}

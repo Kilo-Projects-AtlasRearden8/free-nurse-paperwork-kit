@@ -1,0 +1,6 @@
+Problem: Nurses have no single organized place for shift notes, CE credits, license renewal deadlines, and preceptor sign-offs; a med-surg nurse in Indiana forgets to log her 2-hour sepsis CE course before her October RN license renewal deadline and scrambles through paper scraps trying to recall dates and provider names.
+Who: Staff nurses, new grads, and travel nurses who must track CE hours and RN license renewals themselves.
+Today: They cope with scraps of paper, sticky notes, and memory; it hurts because a missed CE deadline or lost sign-off can mean a lapsed license, a missed shift, or a failed audit.
+Alternatives: 1) Generic printable planners on Etsy — pretty but not nurse-specific; they lack CE trackers, license-renewal checklists, and preceptor sheets. 2) Hospital CE portals — employer-locked, don't travel with the nurse between jobs, and don't include printable shift-note sheets.
+Why this wins: A nurse-specific freebies kit of fillable logs — shift notes, CE tracker, license renewal checklist, preceptor sign-off sheet — in fillable Markdown plus printable HTML, education-only (no medical advice), local-first, official board links only, no secrets or personal data, credited to Asdale Dynamics, LLC.
+VERDICT: BUILD

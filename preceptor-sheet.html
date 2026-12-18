@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preceptor Sign-Off Sheet — Free Nurse Paperwork Kit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #111827; --muted: #4b5563; --line: #9ca3af; --rule: #e5e7eb; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--ink); margin: 0; padding: 16px; line-height: 1.5; font-size: 13px; }
+  .page { max-width: 7.3in; margin: 0 auto; background: #fff; padding: 20px 18px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 10px; margin-bottom: 16px; }
+  h1 { font-size: 17px; margin: 0 0 4px 0; letter-spacing: 0.2px; }
+  .kit { font-size: 11px; color: var(--muted); margin: 0 0 2px 0; }
+  .credit { font-size: 10px; color: var(--muted); margin: 0; }
+  h2 { font-size: 12.5px; margin: 14px 0 6px 0; border-bottom: 1px solid var(--rule); padding-bottom: 3px; }
+  p { margin: 6px 0; }
+  ul { margin: 6px 0 6px 18px; padding: 0; }
+  li { margin: 3px 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px 12px; margin: 8px 0; }
+  .field { margin: 0 0 8px 0; }
+  .field b { color: var(--muted); }
+  input.fill { width: 100%; border: none; border-bottom: 1px solid var(--line); padding: 3px 2px; font: inherit; background: transparent; }
+  input.fill:focus { outline: 2px solid #2563eb; border-bottom-color: #2563eb; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 12px; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+  th { background: #f9fafb; font-weight: 600; color: var(--muted); }
+  .checkboxes { display: flex; gap: 10px; align-items: center; }
+  .reminders { margin-top: 14px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 6px; background: #f9fafb; font-size: 11.5px; }
+  .reminders b { color: var(--ink); }
+  .links { margin-top: 10px; font-size: 11px; color: var(--muted); }
+  .links a { color: #2563eb; text-decoration: underline; }
+  .sig { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .sigline { border-top: 1px solid var(--line); padding-top: 4px; font-size: 11px; color: var(--muted); text-align: center; }
+  @media print {
+    body { padding: 0; background: #fff; }
+    .page { max-width: none; padding: 0; margin: 0; box-shadow: none; }
+    header { border-bottom: 1.5px solid var(--ink); }
+    input.fill { border-bottom: 1px solid var(--ink); }
+    input.fill:focus { outline: none; }
+    a { color: var(--ink); text-decoration: none; }
+    .no-print { display: none !important; }
+  }
+  .no-print { margin-top: 16px; padding: 10px; background: #f3f4f6; border-radius: 6px; font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>Preceptor Sign-Off Sheet</h1>
+<p class="kit">Free Nurse Paperwork Kit &bull; Markdown + printable HTML</p>
+<p class="credit">Education/organization tool only — not medical advice. Credit: Asdale Dynamics, LLC.</p>
+</header>
+
+<h2>Your details</h2>
+<div class="grid">
+  <div class="field"><b>Nurse / orientee name</b><input class="fill" type="text"></div>
+  <div class="field"><b>License #</b><input class="fill" type="text"></div>
+  <div class="field"><b>Preceptor name</b><input class="fill" type="text"></div>
+  <div class="field"><b>Preceptor credentials</b><input class="fill" type="text"></div>
+  <div class="field"><b>Facility / unit</b><input class="fill" type="text"></div>
+  <div class="field"><b>Preceptorship dates</b><input class="fill" type="text"></div>
+</div>
+
+<h2>Skills sign-off</h2>
+<table>
+<thead>
+<tr><th style="width:42%">Skill</th><th style="width:16%">Date demonstrated</th><th style="width:19%">Preceptor initials</th><th style="width:23%">Orientee initials</th></tr>
+</thead>
+<tbody>
+<tr><td>Unit layout and equipment locations</td><td></td><td></td><td></td></tr>
+<tr><td>Medication administration per policy</td><td></td><td></td><td></td></tr>
+<tr><td>IV therapy / line care per policy</td><td></td><td></td><td></td></tr>
+<tr><td>Documentation in the medical record</td><td></td><td></td><td></td></tr>
+<tr><td>Escalation and chain of command</td><td></td><td></td><td></td></tr>
+<tr><td>Emergency codes and response</td><td></td><td></td><td></td></tr>
+<tr><td>Discharge and patient education</td><td></td><td></td><td></td></tr>
+<tr><td>Other: ________________________</td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+<h2>Preceptor comments</h2>
+<ul>
+<li>______________________________________________________________</li>
+<li>______________________________________________________________</li>
+</ul>
+
+<h2>Signatures</h2>
+<div class="sig">
+  <div class="sigline">Preceptor signature<br><input class="fill" type="text"></div>
+  <div class="sigline">Orientee signature<br><input class="fill" type="text"></div>
+  <div class="sigline">Unit manager (optional)<br><input class="fill" type="text"></div>
+  <div class="sigline">Date<br><input class="fill" type="text"></div>
+  <div class="sigline">Date<br><input class="fill" type="text"></div>
+  <div class="sigline">Date<br><input class="fill" type="text"></div>
+</div>
+
+<div class="reminders">
+<b>Quick reminders.</b> A sign-off means you demonstrated the skill under supervision per facility policy — it does not replace facility competency validation. Keep your own copy of this sheet for your records. This sheet is education only — it is not medical advice.
+</div>
+
+<div class="links">
+<b>Official board link (Indiana example):</b> <a href="https://www.in.gov/boards/nursing" target="_blank" rel="noopener">https://www.in.gov/boards/nursing</a> &bull; <b>National council:</b> <a href="https://www.ncsbn.org" target="_blank" rel="noopener">https://www.ncsbn.org</a>
+</div>
+
+<div class="no-print">Print this page (Ctrl+P / Cmd+P). Background graphics may be disabled in your print dialog — the form still prints.</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shift Notes Log — Free Nurse Paperwork Kit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink: #111827; --muted: #4b5563; --line: #9ca3af; --rule: #e5e7eb; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--ink); margin: 0; padding: 16px; line-height: 1.5; font-size: 13px; }
+  .page { max-width: 7.3in; margin: 0 auto; background: #fff; padding: 20px 18px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 10px; margin-bottom: 16px; }
+  h1 { font-size: 17px; margin: 0 0 4px 0; letter-spacing: 0.2px; }
+  .kit { font-size: 11px; color: var(--muted); margin: 0 0 2px 0; }
+  .credit { font-size: 10px; color: var(--muted); margin: 0; }
+  h2 { font-size: 12.5px; margin: 14px 0 6px 0; border-bottom: 1px solid var(--rule); padding-bottom: 3px; }
+  p { margin: 6px 0; }
+  ul { margin: 6px 0 6px 18px; padding: 0; }
+  li { margin: 3px 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px 12px; margin: 8px 0; }
+  .field { margin: 0 0 8px 0; }
+  .field b { color: var(--muted); }
+  input.fill { width: 100%; border: none; border-bottom: 1px solid var(--line); padding: 3px 2px; font: inherit; background: transparent; }
+  input.fill:focus { outline: 2px solid #2563eb; border-bottom-color: #2563eb; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 12px; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+  th { background: #f9fafb; font-weight: 600; color: var(--muted); }
+  .checkboxes { display: flex; gap: 10px; align-items: center; }
+  .reminders { margin-top: 14px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 6px; background: #f9fafb; font-size: 11.5px; }
+  .reminders b { color: var(--ink); }
+  .links { margin-top: 10px; font-size: 11px; color: var(--muted); }
+  .links a { color: #2563eb; text-decoration: underline; }
+  .sig { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sigline { border-top: 1px solid var(--line); padding-top: 4px; font-size: 11px; color: var(--muted); text-align: center; }
+  @media print {
+    body { padding: 0; background: #fff; }
+    .page { max-width: none; padding: 0; margin: 0; box-shadow: none; }
+    header { border-bottom: 1.5px solid var(--ink); }
+    input.fill { border-bottom: 1px solid var(--ink); }
+    input.fill:focus { outline: none; }
+    a { color: var(--ink); text-decoration: none; }
+    .no-print { display: none !important; }
+  }
+  .no-print { margin-top: 16px; padding: 10px; background: #f3f4f6; border-radius: 6px; font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<h1>Shift Notes Log</h1>
+<p class="kit">Free Nurse Paperwork Kit &bull; Markdown + printable HTML</p>
+<p class="credit">Education/organization tool only — not medical advice. Credit: Asdale Dynamics, LLC.</p>
+</header>
+
+<h2>Your details (fill in once)</h2>
+<div class="grid">
+  <div class="field"><b>Nurse name</b><input class="fill" type="text"></div>
+  <div class="field"><b>License #</b><input class="fill" type="text"></div>
+  <div class="field"><b>State</b><input class="fill" type="text"></div>
+  <div class="field"><b>Facility / unit</b><input class="fill" type="text"></div>
+  <div class="field"><b>Role</b><input class="fill" type="text"></div>
+  <div class="field"><b>Shift type worked most</b><input class="fill" type="text"></div>
+</div>
+
+<h2>Per-shift notes</h2>
+<div class="grid">
+  <div class="field"><b>Date</b><input class="fill" type="text"></div>
+  <div class="field"><b>Shift</b><span class="checkboxes"><label><input type="checkbox"> Days</label> <label><input type="checkbox"> Evenings</label> <label><input type="checkbox"> Nights</label></span></div>
+  <div class="field"><b>Unit</b><input class="fill" type="text"></div>
+  <div class="field"><b>Patient load</b><input class="fill" type="text"></div>
+</div>
+<p><b>Key events</b> (what happened, when, who was involved):</p>
+<ul>
+  <li>______________________________________________________________</li>
+  <li>______________________________________________________________</li>
+</ul>
+<p><b>Tasks pending for the next shift</b>:</p>
+<ul>
+  <li>______________________________________________________________</li>
+  <li>______________________________________________________________</li>
+</ul>
+<p><b>Handoff notes received</b>:</p>
+<ul><li>______________________________________________________________</li></ul>
+<p><b>Handoff notes given to the oncoming nurse</b>:</p>
+<ul><li>______________________________________________________________</li></ul>
+<p><b>My priorities for my next shift</b>:</p>
+<ul>
+  <li>______________________________________________________________</li>
+  <li>______________________________________________________________</li>
+</ul>
+
+<div class="sig">
+  <div class="sigline">Signature<br><input class="fill" type="text"></div>
+  <div class="sigline">Date<br><input class="fill" type="text"></div>
+</div>
+
+<div class="reminders">
+<b>Quick reminders.</b> Write notes as close to real time as you can. Never put patient names or identifying details on sheets you keep personally; follow your facility's privacy rules. This sheet organizes your own notes only — it is not medical advice and not part of the patient record.
+</div>
+
+<div class="links">
+<b>Official board link (Indiana example):</b> <a href="https://www.in.gov/boards/nursing" target="_blank" rel="noopener">https://www.in.gov/boards/nursing</a>
+</div>
+
+<div class="no-print">Print this page (Ctrl+P / Cmd+P). Background graphics may be disabled in your print dialog — the form still prints.</div>
+</div>
+</body>
+</html>
